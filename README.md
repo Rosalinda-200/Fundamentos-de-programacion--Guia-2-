@@ -5,8 +5,8 @@
 * **Integrante 2:** Danilo Jose Meriño Gomez
 * **Integrante 3:** Rosalinda Sierra Vega
 
-* **ficha / Materia:** [3602991/Procesamiento de Datos Para Modelos de Inteligencia Artificial]
-* **Docente:** [Natalia Martinez]
+* **ficha / Materia:** 3602991/Procesamiento de Datos Para Modelos de Inteligencia Artificial
+* **Docente:** Natalia Martinez
 * **Entorno utilizado:** Google Colab
 
 ---
