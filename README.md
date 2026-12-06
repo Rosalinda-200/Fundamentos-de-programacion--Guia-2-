@@ -1,9 +1,9 @@
 # Guia-de-aprendizaje-2
 
 ## 👥 Integrantes del Equipo
-* **Integrante 1:** [Samuel Vargas Veloza]
-* **Integrante 2:** [Danilo Jose Meriño Gomez]
-* **Integrante 3:** [Rosa Linda Sierra Vega]
+* **Integrante 1:** Samuel Vargas Veloza
+* **Integrante 2:** Danilo Jose Meriño Gomez
+* **Integrante 3:** Rosalinda Sierra Vega
 
 * **ficha / Materia:** [3602991/Procesamiento de Datos Para Modelos de Inteligencia Artificial]
 * **Docente:** [Natalia Martinez]
